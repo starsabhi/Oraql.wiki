@@ -15,9 +15,11 @@
 |   id       | integer   | not null, primarykey|
 | content| text| not null|
 |userId | integer | not null, foreign key|
+|tagId|integer|not null, foreign key|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 * userId references users table
+*tagId references Tag table
 
 # Answers
 |column name | data type | details  |
@@ -44,3 +46,12 @@
 * userId references users table
 * answerId references Answer table
 
+# Tags
+|column name | data type | details  |
+|------------|-----------|----------|
+|   id       | integer   | not null, primarykey|
+| tagName| string(20) | not null,unique|
+|questionId|integer|not null, foreign key|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
+* questionId references Questions table
