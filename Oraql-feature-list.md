@@ -3,10 +3,6 @@ Welcome to the Oraql wiki!
 Description:
 Oraql is a Quora clone for users to ask and answer questions about supernatural phenomena. Users can also comment on answers.
 
-What features are needed to make this an application that people would use?
-What features would be nice to have if the minimum viable product gets finished?
-Will these features demonstrate everything we've learned during the first half of the course?
-
 1. New account creation, login, and guest/demo login
 * sign-up, login, log out
 * demo login
@@ -45,24 +41,10 @@ Will these features demonstrate everything we've learned during the first half o
 * Discussion of both challenges faced and the way the team solved them
 * Code snippets to highlight the best code
 
-
-Four features:
-Adequate styling
-Smooth, bug-free navigation
-Adequate and appropriate seed data to demonstrate the feature
-
 Bonus:
 Logged in users can upvote comments/questions.
 Logged in users can remove their own like from questions/answers/comments.
 All users can see how many users have liked a question/comment.
 
 
-4 minimum features
-* Questions
-* Answers/comments on answers
-* Search Questions
-* Topics/Tags
-* Bonus: Upvotes, order questions by popularity
-* Bonus: Replies to comments
-* our bonus: profile page
-* our bonus: user flare
+
