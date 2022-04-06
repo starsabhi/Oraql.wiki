@@ -2,7 +2,7 @@
 |column name | data type | details  |
 |------------|-----------|----------|
 |   id       | integer   | not null, primarykey|
-| username | string | not null|
+| username | string | unique,not null|
 |email|string|not null,unique,indexed|
 |password|string.binary|not null|
 |created_at|datetime|not null|
