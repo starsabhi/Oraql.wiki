@@ -63,5 +63,17 @@
 |id         | integer | not null, primary key|
 |questionId| integer | not null , foreign key|
 |tagId | integer | not null, foreign key|
-* tagId references Tag table
+* tagId references Tags table
 * questionId references Questions table
+
+
+# Relationship
+many to many ===>>> question belongsToMany tag
+one to many ====>> user hasMany question 
+one to many ===>>> user hasMany answer
+one to Many ====>> user hasMany comment
+one to many ===>>> question hasMany answer
+one to many ====>>> answers hasMany comment
+
+
+
