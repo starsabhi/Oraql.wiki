@@ -68,12 +68,12 @@
 
 
 # Relationship
-many to many ===>>> question belongsToMany tag
-one to many ====>> user hasMany question 
-one to many ===>>> user hasMany answer
-one to Many ====>> user hasMany comment
-one to many ===>>> question hasMany answer
-one to many ====>>> answers hasMany comment
+|many to many |question belongsToMany tag|
+|one to many | user hasMany question |
+|one to many | user hasMany answer|
+|one to Many | user hasMany comment|
+|one to many | question hasMany answer|
+|one to many | answers hasMany comment|
 
 
 
