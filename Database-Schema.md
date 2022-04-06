@@ -57,10 +57,11 @@
 |updated_at|datetime|not null|
 * questionId references Questions table
 
-#QuestionTags
+# QuestionTags
 |column name|data type | details|
 |------------|-----------|----------|
 |id         | integer | not null, primary key|
 |questionId| integer | not null , foreign key|
 |tagId | integer | not null, foreign key|
-
+* tagId references Tag table
+* questionId references Questions table
