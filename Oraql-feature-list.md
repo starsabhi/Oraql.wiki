@@ -17,15 +17,15 @@ Oraql is a Quora clone for users to ask and answer questions about supernatural 
 * all users can view samples of recent questions
 * bonus: all users can view samples of popular questions
 
-4. Oraql comments
-* logged in users can post comments on questions
-* logged in users can update and delete their own comments
-* all users can view comments on answers/questions
+4. Oraql answers
+* logged in users can post answers on questions
+* logged in users can update and delete their own answers
+* all users can view answers on questions
 
 5. Oraql search
 * any user can search for questions
 * search gives links to relevant question pages
-* stretch: searching for comments
+* stretch: searching for answers
 * search by tag
 
 6. Oraql topics/tags
@@ -42,9 +42,7 @@ Oraql is a Quora clone for users to ask and answer questions about supernatural 
 * Code snippets to highlight the best code
 
 Bonus:
-Logged in users can upvote comments/questions.
-Logged in users can remove their own like from questions/answers/comments.
-All users can see how many users have liked a question/comment.
-
-
-
+Logged-in users can add comments on answers.
+Logged-in users can upvote comments/answers/questions.
+Logged-in users can remove their own like from questions/answers/comments.
+All users can see how many users have liked a question/answer/comment.
