@@ -88,7 +88,7 @@
 # Search Questions
 
 ## Search Interface
-* As a logged in or logged out user I want to be able to use a search bar to search for Questions.
+* As a logged in or logged out user I want to be able to use a search bar in the nav bar to search for Questions.
   * When I type a keyword or phrase into the search bar and submit the search on any page:
     * I will be shown a page with results that contain my search at `/search`.
       * So that I can click on and navigate to `/questions/:id` for that Question.
