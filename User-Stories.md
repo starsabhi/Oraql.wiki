@@ -77,6 +77,19 @@
     * I can write and submit a new Answer to that Question.
       * So that I can give an answer based on my personal experience and knowledge.
 
+## Update Answers
+* As a logged in user, I want to be able to edit any Answers I have posted.
+  * When I'm on the `/questions/:id` page:
+    * I can click "Edit" next to the answer to go to the page `/answers/:id/edit`.
+       * Where my previous answer is already populated.
+         * So I can make changes to it.
+
+## Deleting Answers
+* As a logged in user, I want to be able to delete my Answers by clicking a Delete button associated with the Answer anywhere that Answer appears.
+  * When I'm on the `/questions/:id` pages:
+    * I can click "Delete" nest to the Answer to permanently delete an Answer I have posted.
+       * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+
 # Comments
 
 ## Create Comments
@@ -84,6 +97,19 @@
   * When I'm on the `/answers/:id/new-comment` page:
     * I can write and submit a new comment to that Answer.
       * So that I can contribute to the discussion based on my personal experience and knowledge.
+
+## Update Comments
+* As a logged in user, I want to be able to edit any Comments I have posted.
+  * When I'm on the `/questions/:id` page:
+    * I can click "Edit" next to the Comment to go to the page `/comments/:id/edit`.
+       * Where my previous comment is already populated.
+         * So I can make changes to it.
+
+## Deleting Comment
+* As a logged in user, I want to be able to delete my Comments by clicking a Delete button associated with the Comment.
+  * When I'm on the `/questions/:id` pages:
+    * I can click "Delete" nest to the Comment to permanently delete a Comment I have posted.
+       * So that when I realize I shouldn't have publicly said something, I can easily remove it.
 
 # Search Questions
 
