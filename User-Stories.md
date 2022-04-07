@@ -41,6 +41,7 @@
   * When I'm on the `/new-question` page:
     * I can write and submit a new Question.
       * So that I can ask questions about supernatural encounters and phenomena.
+    * I can add one or more relevant tags to my question to help others searching for related topics.
 
 ## Viewing Questions
 * As a logged in or logged out user, I want to be able to view a selection of the most recent Questions.
@@ -71,34 +72,24 @@
 # Answers
 
 ## Create Answers
-* As a logged in user, I want to be able to navigate to an Answer submission page from a Question.
-  * When I'm on the `/questions/:id` page:
-    * I 
+* As a logged in user, I want to be able to submit a new Answer to a Question.
+  * When I'm on the `/questions/:id/new-answer` page:
     * I can write and submit a new Answer to that Question.
       * So that I can give an answer based on my personal experience and knowledge.
 
-## Viewing Questions
-* As a logged in or logged out user, I want to be able to view a selection of the most recent Questions.
-   * When I'm on the `/questions` page:
-      * I can view the ten most recently posted Questions.
-         * So that I can read and interact with the questions of other users.
+# Comments
 
-* As a logged in or logged out user, I want to be able to view a specific Question and its associated Answers and comments on Answers.
-  * When I'm on the `/questions/:id` page:
-     * I can view the content of the Question, as well as the associated Answers and comments on Answers.
-  
-* As a logged in user, I want to be able to contribute to the Question discussion.
-  * When I'm on the `/questions/:id` page:
-     * I can add my own Answers and comments to Answers posted by other users.
+## Create Comments
+* As a logged in user, I want to be able to submit a new Comment to an Answer.
+  * When I'm on the `/answers/:id/new-comment` page:
+    * I can write and submit a new comment to that Answer.
+      * So that I can contribute to the discussion based on my personal experience and knowledge.
 
-## Updating Questions
-* As a logged in user, I want to be able to edit my Questions by clicking an Edit button associated with the Question anywhere that Question appears.
-  * When I'm on the `/questions`, `/questions/:id`, or `/users/:id/questions` pages:
-    * I can click "Edit" to make permanent changes to Questions I have posted.
-       * So that I can fix any errors I make in my Question.
+# Search Questions
 
-## Deleting Questions
-* As a logged in user, I want to be able to delete my Questions by clicking a Delete button associated with the Question anywhere that Question appears.
-  * When I'm on the `/questions`, `/questions/:id`, or `/users/:id/questions` pages:
-    * I can click "Delete" to permanently delete a Question I have posted.
-       * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+## Search Interface
+* As a logged in or logged out user I want to be able to use a search bar to search for Questions.
+  * When I type a keyword or phrase into the search bar and submit the search on any page:
+    * I will be shown a page with results that contain my search.
+      * So that I can click on and navigate to that Question page.
+    * If there are no relevant results found, I will be shown a page that says there are no results found.
