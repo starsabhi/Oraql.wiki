@@ -94,7 +94,22 @@ Acceptance Criteria
     * I can click "Delete" next to the Answer to permanently delete an Answer I have posted.
        * So that when I realize I shouldn't have publicly said something, I can easily remove it.
 
-# Comments
+
+# Search Questions
+
+## Search Interface
+* As a logged in or logged out user I want to be able to use a search bar in the nav bar to search for Questions.
+  * When I type a keyword or phrase into the search bar and submit the search on any page:
+    * I will be shown a page with results that contain my search at `/search`.
+      * So that I can click on and navigate to `/questions/:id` for that Question.
+    * If there are no relevant results found, I will be shown a page that says there are no results found.
+
+
+
+
+
+# Bonus
+## Comments
 
 ## Create Comments
 * As a logged in user, I want to be able to submit a new Comment to an Answer.
@@ -115,11 +130,3 @@ Acceptance Criteria
     * I can click "Delete" next to the Comment to permanently delete a Comment I have posted.
        * So that when I realize I shouldn't have publicly said something, I can easily remove it.
 
-# Search Questions
-
-## Search Interface
-* As a logged in or logged out user I want to be able to use a search bar in the nav bar to search for Questions.
-  * When I type a keyword or phrase into the search bar and submit the search on any page:
-    * I will be shown a page with results that contain my search at `/search`.
-      * So that I can click on and navigate to `/questions/:id` for that Question.
-    * If there are no relevant results found, I will be shown a page that says there are no results found.
