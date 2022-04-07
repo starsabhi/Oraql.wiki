@@ -87,7 +87,7 @@
 ## Deleting Answers
 * As a logged in user, I want to be able to delete my Answers by clicking a Delete button associated with the Answer anywhere that Answer appears.
   * When I'm on the `/questions/:id` pages:
-    * I can click "Delete" nest to the Answer to permanently delete an Answer I have posted.
+    * I can click "Delete" next to the Answer to permanently delete an Answer I have posted.
        * So that when I realize I shouldn't have publicly said something, I can easily remove it.
 
 # Comments
@@ -108,7 +108,7 @@
 ## Deleting Comment
 * As a logged in user, I want to be able to delete my Comments by clicking a Delete button associated with the Comment.
   * When I'm on the `/questions/:id` pages:
-    * I can click "Delete" nest to the Comment to permanently delete a Comment I have posted.
+    * I can click "Delete" next to the Comment to permanently delete a Comment I have posted.
        * So that when I realize I shouldn't have publicly said something, I can easily remove it.
 
 # Search Questions
