@@ -129,7 +129,7 @@ As a Logged In User, I can log out of my account so I can ensure it isn’t used
 
 ## Create Answers
 * As a logged in user, I want to be able to submit a new Answer to a Question.
-  * When I'm on the `/questions/:id/new-answer` page:
+  * When I'm on the `/questions/:id/answers/new` page:
     * I can write and submit a new Answer to that Question.
       * So that I can give an answer based on my personal experience and knowledge.
 
