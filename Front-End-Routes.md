@@ -63,3 +63,12 @@ This page displays a form for creating a new question
 * Routes from page:
 
     `POST /questions`
+
+# /questions/:id
+This page displays a specific question and all answers to the question
+* Route to page:
+
+    `GET /questions/:id`
+* Routes from page:
+
+    `some route`
