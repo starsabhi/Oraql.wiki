@@ -11,7 +11,6 @@
       * So that I can try again without needing to refill forms I entered valid data into.
 
 
-(Xiaowen copied from Required User Stories)
 As a User, I want to create an account so I can use the website. 
 
 **Acceptance Criteria**
@@ -19,10 +18,12 @@ As a User, I want to create an account so I can use the website.
 - [ ] When clicking the link/button the user is redirected to a sign up form.
 - [ ] After filling out the form and clicking a Submit button an account is created. 
 - [ ] A message is displayed to the user indicating that the account has been created. (optional)
-- [ ] The user is redirected to an appropriate page (determined by the developer)
-- [ ] The user has some indication that the user is now logged in. 
+- [ ] The user is redirected to the home page.
+- [ ] On navbar, username is displayed that indicates that the user is now logged in. 
 
-
+Error handling:
+- [ ] If the username/email already exists, the signup form fails, error message appears
+- [ ] A message is displayed to the end user indicating which fields are invalid. A user must have username(string; 20 characters), email (string; 255 characters) and password (string; 30 characters). 
 
 
 
@@ -37,7 +38,6 @@ As a User, I want to create an account so I can use the website.
         * So that I can try again without needing to refill forms I entered valid data into.
 
 
-(Xiaowen copied from Required User Stories)
 As a User, I want to login with my previously created account so I can use the website. 
 
 **Acceptance Criteria**
@@ -45,25 +45,27 @@ As a User, I want to login with my previously created account so I can use the w
 - [ ] When clicking the link/button the user is redirected to a login form. 
 - [ ] After filling out the form with username and password and clicking a Login button the user is logged in.  
 - [ ] A message is displayed to the user indicating that the user has successfully logged in (optional) 
-- [ ] The user is redirected to an appropriate page (determined by the developer)
+- [ ] The user is redirected to the home page.
 - [ ] The user can visually identify they’ve been logged in by having their username displayed in the navigation bar. 
 
+Error handling:
+- [ ] If the username/password combination is wrong, or the user does not exist the login fails. 
+- [ ] A message is displayed to the end user indicating which fields are invalid. 
 
 
 ## Demo User
-* As an unregistered and unauthorized user, I would like an easy to find and clear button on both the `/signup` and `/login` pages to allow me to visit the site as a guest without signing up or logging in.
-  * When I'm on either the `/signup` or `/login` pages:
+* As an unregistered and unauthorized user, I would like an easy to find and clear button on nav bar to allow me to visit the site as a guest without signing up or logging in.
      * I can click on a Demo User button to log me in and allow me access as a normal user.
         * So that I can test the site's features and functionality without needing to stop and enter credentials.
 
 
-(Xiaowen copied from Required User Stories)
 As a Project Manager, I can use a Demo Account so that I can use the application without having to use the signup form.  
 
 **Acceptance Criteria**
-- [ ] A link/button appears in the navigation form and/or Login Form titled “Demo Login”  (only when logged out)
+- [ ] A link/button titled “Demo Login” in the nav bar (only when logged out)
 - [ ] When clicking this button/link the user is automatically logged in as a Demo User (a previously created account for testing) without the need to fill out the signup/login form. 
 - [ ] The user is redirected as if they successfully completed the Log In form.
+- [ ] The demo user can visually identify they’ve been logged in by having their username displayed in the navigation bar. 
 
 
 
@@ -74,7 +76,6 @@ As a Project Manager, I can use a Demo Account so that I can use the application
           * So that I can easily log out to keep my information secure.
 
 
-(Xiaowen copied from Required User Stories)
 As a Logged In User, I can log out of my account so I can ensure it isn’t used without my permission. 
 
 **Acceptance Criteria**
@@ -82,8 +83,6 @@ As a Logged In User, I can log out of my account so I can ensure it isn’t used
 - [ ] When clicking this button/link the session ends and the user is logged out. 
 - [ ] When refreshing the page or traveling to other pages the user does not appear to be logged in 
 - [ ] The logged out user can log in with a separate account without issue. 
-
-
 
 
 # Questions
@@ -94,6 +93,14 @@ As a Logged In User, I can log out of my account so I can ensure it isn’t used
     * I can write and submit a new Question.
       * So that I can ask questions about supernatural encounters and phenomena.
     * I can add one or more relevant tags to my question to help others searching for related topics.
+
+**Acceptance Criteria**
+- [ ] A link/button appears in the navigation for a form for creating a new question (only when logged in).
+- [ ] When clicking this link/button the user is redirected to the form for creating a new question.
+- [ ] The form has an input area for the question
+- [ ] The form has a select area for a dropdown menu of a list of tags
+- [ ] The form has a submit button to post the question. When clicking the button the user is redirected to that newly created question's page.
+- [ ] The form has a cancel button to cancel creating the question. When clicking the button the user is redirected to the page displaying all questions.
 
 ## Viewing Questions
 * As a logged in or logged out user, I want to be able to view a selection of the most recent Questions.
@@ -163,10 +170,7 @@ As a Logged In User, I can log out of my account so I can ensure it isn’t used
 As a Developer, I want to validate the LogIn/Signup forms being submitted so my users have a good experience when using my application. 
 
 **Acceptance Criteria**
-- [ ] (Log In) If the username/password combination is wrong, or the user does not exist the login fails. 
-- [ ] (Log In) A message is displayed to the end user indicating which fields are invalid. 
-- [ ] (Sign Up) If the username/email already exists, the signup form fails
-- [ ] (Sign Up) A message is displayed to the end user indicating which fields are invalid. 
+
 
 
 
