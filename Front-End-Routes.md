@@ -36,12 +36,7 @@ This page displays a sign up form
 * Routes from page:
 
     `POST /users/signup`
-# /users
-This page displays a table of all users
 
-* Route to page:
-
-    `GET /users`
 # /questions
 This page displays all questions
 
