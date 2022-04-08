@@ -1,12 +1,8 @@
-(https://github.com/Alec-Keeler/jan_demo_code/wiki/Front-End-Routes)
-
-(https://github.com/appacademy-starters/express-project-planning-example/wiki/Frontend-Routes)
-
 
 # Navbar
 A navbar is displayed across all pages of the app, and contains links to:
-
- `GET /users`
+ 
+ `GET /`
 
  `GET /users/signup`
 
@@ -14,9 +10,9 @@ A navbar is displayed across all pages of the app, and contains links to:
 
  `GET /users/logout`
 
- `GET /posts`
+ `GET /search`
 
- `GET /posts/new`
+ `GET /questions/new`
 
 # /users/login
 This page displays a log in form
@@ -24,9 +20,13 @@ This page displays a log in form
 * Route to page:
 
     `GET /users/login`
+
 * Routes from page:
 
     `POST /users/login`
+
+    `GET /users/signup`
+
 # /users/signup
 This page displays a sign up form
 
@@ -37,6 +37,8 @@ This page displays a sign up form
 
     `POST /users/signup`
 
+    `GET /users/login`
+
 # /questions
 This page displays all questions
 
@@ -45,9 +47,13 @@ This page displays all questions
     `GET /questions`
 * Routes from page:
 
-    `DELETE /questions/:id`
+    `GET /questions/new`
 
-    `PUT /questions/:id`
+    `GET /questions/:id`
+
+    `POST /questions/:id/delete`
+
+    `GET /questions/:id/edit`
 
 # /questions/new
 This page displays a form for creating a new question
@@ -59,6 +65,8 @@ This page displays a form for creating a new question
 
     `POST /questions`
 
+    `GET /questions` (cancel creating a new question and redirect to Questions page)
+
 # /questions/:id
 This page displays a specific question and all answers to the question
 * Route to page:
@@ -66,4 +74,17 @@ This page displays a specific question and all answers to the question
     `GET /questions/:id`
 * Routes from page:
 
-    `some route`
+    `GET /questions/:id/answers/new`
+
+    `PUT /answers/:id`  (API route)
+
+    `DELETE /answers/:id` (API route)
+
+# /search/results
+This page displays results of a search
+* Route to page:
+
+    `GET /search/results`
+* Routes from page:
+
+    `GET /questions/:id`  (a list of questions)
