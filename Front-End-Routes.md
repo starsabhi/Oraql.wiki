@@ -80,6 +80,17 @@ This page displays a specific question and all answers to the question
 
     `DELETE /answers/:id` (API route)
 
+# /questions/:id/answers/new
+This page displays a form to create a new answer to a question
+* Route to page:
+
+    `GET /questions/:id/answers/new`
+* Routes from page:
+
+    `POST /questions/:id/answers`
+
+    `GET /questions/:id/`  (cancel creating a new answer)
+
 # /search/results
 This page displays results of a search
 * Route to page:
