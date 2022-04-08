@@ -104,32 +104,50 @@ As a Logged In User, I can log out of my account so I can ensure it isn’t used
 
 ## Viewing Questions
 * As a logged in or logged out user, I want to be able to view a selection of the most recent Questions.
-   * When I'm on the `/questions` page:
-      * I can view the ten most recently posted Questions.
+   * When I'm on the `/` page:
+      * I can view all recently posted Questions.
          * So that I can read and interact with the questions of other users.
 
-* As a logged in or logged out user, I want to be able to view a specific Question and its associated Answers and comments on Answers.
+**Acceptance Criteria**
+- [ ] Displays all recently posted Questions ordered by created date. 
+- [ ] Each question has its own link on the text.
+- [ ] Each question has tags.
+- [ ] When clicking on a question, users will be taken to the page of that specific Question and its associated Answers.
+
+## Viewing A Question
+* As a logged in or logged out user, I want to be able to view a specific Question and its associated Answers.
   * When I'm on the `/questions/:id` page:
-     * I can view the content of the Question, as well as the associated Answers and comments on Answers.
+     * I can view the content of the Question, as well as the associated Answers.
   
 * As a logged in user, I want to be able to contribute to the Question discussion.
   * When I'm on the `/questions/:id` page:
-     * I can add my own Answers and comments to Answers posted by other users.
+     * I can add my own Answers.
+
+* As a logged in user that created the question, I want to be able to delete the question.
+  * When I'm on the `/questions/:id` page:
+    * I can delete my own question, including all associated Answers.
+
+**Acceptance Criteria**
+- [ ] Displays the Question and its associated Answers and Tags.
+- [ ] A edit button (question that the logged in user created). When clicking on the button, users will be taken to a page with a form to edit the question.
+- [ ] A delete button (question that the logged in user created). When clicking on the button, users will be taken to the home page.
+- [ ] A button to create new answer for that question (for logged in users). When clicking on the button, users will be taken to the page to create a new answer for that question.
+- [ ] A button to edit an answer that the logged in user created (see updating questions user story).
+- [ ] A button to delete an answer that the logged in user created. When clicking on the delete button, the answer that the logged in user created will disappear.
+
 
 
 ## Updating Questions
 * As a logged in user, I want to be able to edit my Questions by clicking an Edit button associated with the Question anywhere that Question appears.
-  * When I'm on the `/questions`, `/questions/:id`, or `/users/:id/questions` pages:
+  * When I'm on the `/questions/:id` page:
     * I can click "Edit" to make permanent changes to Questions I have posted.
        * So that I can fix any errors I make in my Question.
 
-
-## Deleting Questions
-* As a logged in user, I want to be able to delete my Questions by clicking a Delete button associated with the Question anywhere that Question appears.
-  * When I'm on the `/questions`, `/questions/:id`, or `/users/:id/questions` pages:
-    * I can click "Delete" to permanently delete a Question I have posted.
-       * So that when I realize I shouldn't have publicly said something, I can easily remove it.
-
+**Acceptance Criteria**
+- [ ] Displays content of the current question
+- [ ] Displays a form to edit the current question (for the user that created the question)
+- [ ] Has a submit button. When clicking on the button, user will be redirected to the page of that question.
+- [ ] Has a cancel button. When clicking on the button, user will be redirected to the page of that question without any change of the question.
 
 
 # Answers
@@ -140,18 +158,29 @@ As a Logged In User, I can log out of my account so I can ensure it isn’t used
     * I can write and submit a new Answer to that Question.
       * So that I can give an answer based on my personal experience and knowledge.
 
+**Acceptance Criteria**
+- [ ] Displays content of the current question.
+- [ ] Displays a form to add a new answer to the question.
+- [ ] Has a text area.
+- [ ] Has a submit button. When clicking on the button, user will be redirected to the page of that question.
+- [ ] Has a cancel button. When clicking on the button, user will be redirected to the page of that question without creating a new answer.
+
+
 ## Update Answers
 * As a logged in user, I want to be able to edit any Answers I have posted.
   * When I'm on the `/questions/:id` page:
-    * I can click "Edit" next to the answer to go to the page `/answers/:id/edit`.
+    * I can click "Edit" next to the answer to get a form in the same page.
        * Where my previous answer is already populated.
          * So I can make changes to it.
 
-## Deleting Answers
-* As a logged in user, I want to be able to delete my Answers by clicking a Delete button associated with the Answer anywhere that Answer appears.
-  * When I'm on the `/questions/:id` pages:
-    * I can click "Delete" next to the Answer to permanently delete an Answer I have posted.
-       * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+**Acceptance Criteria**
+- [ ] Displays content of the current question.
+- [ ] Displays all the other answers.
+- [ ] The current question disappears.
+- [ ] Displays a form that contains the current answer in the text area to edit the current answer.
+- [ ] Has a submit button. When clicking on the button, the form will disappear and user will see the updated answer.
+- [ ] Has a cancel button. When clicking on the button, the form will disappear and user will see the original answer.
+
 
 
 # Search Questions
