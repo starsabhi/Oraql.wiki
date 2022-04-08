@@ -192,10 +192,12 @@ As a Logged In User, I can log out of my account so I can ensure it isn’t used
       * So that I can click on and navigate to `/questions/:id` for that Question.
     * If there are no relevant results found, I will be shown a page that says there are no results found.
 
+**Acceptance Criteria**
+- [ ] Displays all related Questions ordered by created date. 
+- [ ] Each question has its own link on the text.
+- [ ] Each question has tags.
+- [ ] When clicking on a question, users will be taken to the page of that specific Question and its associated Answers.
 
-
-
-(Xiaowen copied from Required User Stories)
 # Auth Styling
 As a User, I would like to see at least basic styling on the signup and login forms so that the application doesn’t appear too similarly to the default application provided. 
 **NOTE**: Specific style choices are up to you. But use common sense given your time, ability and wireframes. 
