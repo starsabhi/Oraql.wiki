@@ -42,24 +42,24 @@ This page displays a table of all users
 * Route to page:
 
     `GET /users`
-# /posts
-This page displays all posts
+# /questions
+This page displays all questions
 
 * Route to page:
 
-    `GET /posts`
+    `GET /questions`
 * Routes from page:
 
-    `DELETE /posts/:id`
+    `DELETE /questions/:id`
 
-    `PUT /posts/:id`
+    `PUT /questions/:id`
 
-# /posts/new
-This page displays a form for creating a new post
+# /questions/new
+This page displays a form for creating a new question
 
 * Route to page:
 
-    `GET /posts/new`
+    `GET /questions/new`
 * Routes from page:
 
-    `POST /posts`
+    `POST /questions`
