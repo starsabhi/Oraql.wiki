@@ -1,5 +1,15 @@
 # Users
 
+## Navbar
+* As a logged in or logged out user, I want to have access to login/logout, sign up, home page, search bar, ask-a-question button and our mystery icon.
+ * When I'm on any page:
+   * I can get to log in, sign up, home page, search bar, ask-a-question button and our mystery icon.
+
+**Acceptance Criteria**
+- [ ] when clicking on any button, users will be taken to corresponding page.
+- [ ] when clicking on ask-a-question button, logged out users will be taken to log in page, while logged in users will be taken to the create a question page.
+
+
 ## Sign Up
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
   * When I'm on the `/signup` page:
@@ -47,6 +57,7 @@ As a User, I want to login with my previously created account so I can use the w
 - [ ] A message is displayed to the user indicating that the user has successfully logged in (optional) 
 - [ ] The user is redirected to the home page.
 - [ ] The user can visually identify they’ve been logged in by having their username displayed in the navigation bar. 
+- [ ] A logout button will be displayed in nav bar.
 
 Error handling:
 - [ ] If the username/password combination is wrong, or the user does not exist the login fails. 
@@ -95,8 +106,6 @@ As a Logged In User, I can log out of my account so I can ensure it isn’t used
     * I can add one or more relevant tags to my question to help others searching for related topics.
 
 **Acceptance Criteria**
-- [ ] A link/button appears in the navigation for a form for creating a new question (only when logged in).
-- [ ] When clicking this link/button the user is redirected to the form for creating a new question.
 - [ ] The form has an input area for the question
 - [ ] The form has a select area for a dropdown menu of a list of tags
 - [ ] The form has a submit button to post the question. When clicking the button the user is redirected to that newly created question's page.
@@ -136,6 +145,7 @@ Error handling
 - [ ] A edit button (question that the logged in user created). When clicking on the button, users will be taken to a page with a form to edit the question.
 - [ ] A delete button (question that the logged in user created). When clicking on the button, users will be taken to the home page.
 - [ ] A button to create new answer for that question (for logged in users). When clicking on the button, users will be taken to the page to create a new answer for that question.
+- [ ] For logged out users, when clicking on the button to create an answer, users will be redirected to the log in page.
 - [ ] A button to edit an answer that the logged in user created (see updating questions user story).
 - [ ] A button to delete an answer that the logged in user created. When clicking on the delete button, the answer that the logged in user created will disappear.
 
