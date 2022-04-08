@@ -2,9 +2,9 @@
 |column name | data type | details  |
 |------------|-----------|----------|
 |   id       | integer   | not null, primarykey|
-| username | string | unique,not null|
+| username | string(20) | unique,not null|
 |email|string|not null,unique,indexed|
-|password|string|not null|
+|password|string(30)|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 * Index on email, unique: true
