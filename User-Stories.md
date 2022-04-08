@@ -188,7 +188,7 @@ As a Logged In User, I can log out of my account so I can ensure it isn’t used
 ## Search Interface
 * As a logged in or logged out user I want to be able to use a search bar in the nav bar to search for Questions.
   * When I type a keyword or phrase into the search bar and submit the search on any page:
-    * I will be shown a page with results that contain my search at `/search`.
+    * I will be shown a page with results that contain my search at `/search/results`.
       * So that I can click on and navigate to `/questions/:id` for that Question.
     * If there are no relevant results found, I will be shown a page that says there are no results found.
 
@@ -197,14 +197,7 @@ As a Logged In User, I can log out of my account so I can ensure it isn’t used
 - [ ] Each question has its own link on the text.
 - [ ] Each question has tags.
 - [ ] When clicking on a question, users will be taken to the page of that specific Question and its associated Answers.
-
-# Auth Styling
-As a User, I would like to see at least basic styling on the signup and login forms so that the application doesn’t appear too similarly to the default application provided. 
-**NOTE**: Specific style choices are up to you. But use common sense given your time, ability and wireframes. 
-
-**Acceptance Criteria**
-- [ ] Sign up and Login forms have been styled appropriately. 
-
+- [ ] If there are no relevant results found, display a message that says there are no results found.
 
 
 
