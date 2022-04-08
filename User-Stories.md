@@ -10,8 +10,18 @@
       * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
       * So that I can try again without needing to refill forms I entered valid data into.
 
-Acceptance Criteria
-  * 
+
+(Xiaowen copied from Required User Stories)
+As a User, I want to create an account so I can use the website. 
+
+**Acceptance Criteria**
+- [ ] A link/button appears in the navigation for Sign Up (only when not already logged in)
+- [ ] When clicking the link/button the user is redirected to a sign up form.
+- [ ] After filling out the form and clicking a Submit button an account is created. 
+- [ ] A message is displayed to the user indicating that the account has been created. (optional)
+- [ ] The user is redirected to an appropriate page (determined by the developer)
+- [ ] The user has some indication that the user is now logged in. 
+
 
 
 
@@ -26,17 +36,55 @@ Acceptance Criteria
       * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
         * So that I can try again without needing to refill forms I entered valid data into.
 
+
+(Xiaowen copied from Required User Stories)
+As a User, I want to login with my previously created account so I can use the website. 
+
+**Acceptance Criteria**
+- [ ] A link/button appears in the navigation for Log In (only when not already logged in)
+- [ ] When clicking the link/button the user is redirected to a login form. 
+- [ ] After filling out the form with username and password and clicking a Login button the user is logged in.  
+- [ ] A message is displayed to the user indicating that the user has successfully logged in (optional) 
+- [ ] The user is redirected to an appropriate page (determined by the developer)
+- [ ] The user can visually identify they’ve been logged in by having their username displayed in the navigation bar. 
+
+
+
 ## Demo User
 * As an unregistered and unauthorized user, I would like an easy to find and clear button on both the `/signup` and `/login` pages to allow me to visit the site as a guest without signing up or logging in.
   * When I'm on either the `/signup` or `/login` pages:
      * I can click on a Demo User button to log me in and allow me access as a normal user.
         * So that I can test the site's features and functionality without needing to stop and enter credentials.
 
+
+(Xiaowen copied from Required User Stories)
+As a Project Manager, I can use a Demo Account so that I can use the application without having to use the signup form.  
+
+**Acceptance Criteria**
+- [ ] A link/button appears in the navigation form and/or Login Form titled “Demo Login”  (only when logged out)
+- [ ] When clicking this button/link the user is automatically logged in as a Demo User (a previously created account for testing) without the need to fill out the signup/login form. 
+- [ ] The user is redirected as if they successfully completed the Log In form.
+
+
+
 ## Log Out
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
    * While on any page of the site:
       * I can log out of my account and be redirected to a page displaying recent Questions.
           * So that I can easily log out to keep my information secure.
+
+
+(Xiaowen copied from Required User Stories)
+As a Logged In User, I can log out of my account so I can ensure it isn’t used without my permission. 
+
+**Acceptance Criteria**
+- [ ] A link/button appears in the navigation for Log Out (only when logged in)
+- [ ] When clicking this button/link the session ends and the user is logged out. 
+- [ ] When refreshing the page or traveling to other pages the user does not appear to be logged in 
+- [ ] The logged out user can log in with a separate account without issue. 
+
+
+
 
 # Questions
 
@@ -61,17 +109,21 @@ Acceptance Criteria
   * When I'm on the `/questions/:id` page:
      * I can add my own Answers and comments to Answers posted by other users.
 
+
 ## Updating Questions
 * As a logged in user, I want to be able to edit my Questions by clicking an Edit button associated with the Question anywhere that Question appears.
   * When I'm on the `/questions`, `/questions/:id`, or `/users/:id/questions` pages:
     * I can click "Edit" to make permanent changes to Questions I have posted.
        * So that I can fix any errors I make in my Question.
 
+
 ## Deleting Questions
 * As a logged in user, I want to be able to delete my Questions by clicking a Delete button associated with the Question anywhere that Question appears.
   * When I'm on the `/questions`, `/questions/:id`, or `/users/:id/questions` pages:
     * I can click "Delete" to permanently delete a Question I have posted.
        * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+
+
 
 # Answers
 
@@ -104,6 +156,27 @@ Acceptance Criteria
       * So that I can click on and navigate to `/questions/:id` for that Question.
     * If there are no relevant results found, I will be shown a page that says there are no results found.
 
+
+
+(Xiaowen copied from Required User Stories)
+# Error handling Complete
+As a Developer, I want to validate the LogIn/Signup forms being submitted so my users have a good experience when using my application. 
+
+**Acceptance Criteria**
+- [ ] (Log In) If the username/password combination is wrong, or the user does not exist the login fails. 
+- [ ] (Log In) A message is displayed to the end user indicating which fields are invalid. 
+- [ ] (Sign Up) If the username/email already exists, the signup form fails
+- [ ] (Sign Up) A message is displayed to the end user indicating which fields are invalid. 
+
+
+
+(Xiaowen copied from Required User Stories)
+# Auth Styling
+As a User, I would like to see at least basic styling on the signup and login forms so that the application doesn’t appear too similarly to the default application provided. 
+**NOTE**: Specific style choices are up to you. But use common sense given your time, ability and wireframes. 
+
+**Acceptance Criteria**
+- [ ] Sign up and Login forms have been styled appropriately. 
 
 
 
