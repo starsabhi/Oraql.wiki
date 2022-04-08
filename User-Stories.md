@@ -90,7 +90,7 @@ As a Logged In User, I can log out of my account so I can ensure it isn’t used
 
 ## Create Questions
 * As a logged in user, I want to be able to post new Questions.
-  * When I'm on the `/new-question` page:
+  * When I'm on the `/questions/new` page:
     * I can write and submit a new Question.
       * So that I can ask questions about supernatural encounters and phenomena.
     * I can add one or more relevant tags to my question to help others searching for related topics.
