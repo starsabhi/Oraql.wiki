@@ -165,14 +165,6 @@ As a Logged In User, I can log out of my account so I can ensure it isn’t used
 
 
 
-(Xiaowen copied from Required User Stories)
-# Error handling Complete
-As a Developer, I want to validate the LogIn/Signup forms being submitted so my users have a good experience when using my application. 
-
-**Acceptance Criteria**
-
-
-
 
 (Xiaowen copied from Required User Stories)
 # Auth Styling
