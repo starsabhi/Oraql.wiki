@@ -1,6 +1,6 @@
-(copied from https://github.com/Alec-Keeler/jan_demo_code/wiki/Front-End-Routes)
+(https://github.com/Alec-Keeler/jan_demo_code/wiki/Front-End-Routes)
 
-(another template: https://github.com/appacademy-starters/express-project-planning-example/wiki/Frontend-Routes)
+(https://github.com/appacademy-starters/express-project-planning-example/wiki/Frontend-Routes)
 
 
 # Navbar
