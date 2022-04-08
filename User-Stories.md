@@ -102,6 +102,10 @@ As a Logged In User, I can log out of my account so I can ensure it isn’t used
 - [ ] The form has a submit button to post the question. When clicking the button the user is redirected to that newly created question's page.
 - [ ] The form has a cancel button to cancel creating the question. When clicking the button the user is redirected to the page displaying all questions.
 
+Error handling
+- [ ] Input cannot be empty. If input is empty, submission will fail and an error message will be displayed.
+- [ ] If a question does not have a tag, submission will fail and an error message will be displayed.
+
 ## Viewing Questions
 * As a logged in or logged out user, I want to be able to view a selection of the most recent Questions.
    * When I'm on the `/` page:
@@ -149,6 +153,10 @@ As a Logged In User, I can log out of my account so I can ensure it isn’t used
 - [ ] Has a submit button. When clicking on the button, user will be redirected to the page of that question.
 - [ ] Has a cancel button. When clicking on the button, user will be redirected to the page of that question without any change of the question.
 
+Error handling
+- [ ] Input cannot be empty. If input is empty, submission will fail and an error message will be displayed.
+- [ ] If a question does not have a tag, submission will fail and an error message will be displayed.
+
 
 # Answers
 
@@ -164,6 +172,10 @@ As a Logged In User, I can log out of my account so I can ensure it isn’t used
 - [ ] Has a text area.
 - [ ] Has a submit button. When clicking on the button, user will be redirected to the page of that question.
 - [ ] Has a cancel button. When clicking on the button, user will be redirected to the page of that question without creating a new answer.
+
+Error handling
+- [ ] Text area cannot be empty. If text area is empty, submission will fail and an error message will be displayed.
+
 
 
 ## Update Answers
@@ -181,6 +193,8 @@ As a Logged In User, I can log out of my account so I can ensure it isn’t used
 - [ ] Has a submit button. When clicking on the button, the form will disappear and user will see the updated answer.
 - [ ] Has a cancel button. When clicking on the button, the form will disappear and user will see the original answer.
 
+Error handling
+- [ ] Text area cannot be empty. If text area is empty, submission will fail and an error message will be displayed.
 
 
 # Search Questions
@@ -199,6 +213,8 @@ As a Logged In User, I can log out of my account so I can ensure it isn’t used
 - [ ] When clicking on a question, users will be taken to the page of that specific Question and its associated Answers.
 - [ ] If there are no relevant results found, display a message that says there are no results found.
 
+Error handling
+- [ ] Input cannot be empty. If input is empty, submission will fail.
 
 
 # Bonus
