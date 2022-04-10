@@ -103,7 +103,7 @@ As a Logged In User, I can log out of my account so I can ensure it isn’t used
   * When I'm on the `/questions/new` page:
     * I can write and submit a new Question.
       * So that I can ask questions about supernatural encounters and phenomena.
-    * I can add one or more relevant tags to my question to help others searching for related topics.
+    * I can add one tag to my question to help others searching for related topics.
 
 **Acceptance Criteria**
 - [ ] The form has an input area for the question
@@ -124,7 +124,7 @@ Error handling
 **Acceptance Criteria**
 - [ ] Displays all recently posted Questions ordered by created date. 
 - [ ] Each question has its own link on the text.
-- [ ] Each question has tags.
+- [ ] Each question has a tag.
 - [ ] When clicking on a question, users will be taken to the page of that specific Question and its associated Answers.
 
 ## Viewing A Question
@@ -141,7 +141,7 @@ Error handling
     * I can delete my own question, including all associated Answers.
 
 **Acceptance Criteria**
-- [ ] Displays the Question and its associated Answers and Tags.
+- [ ] Displays the Question and its associated Answers and Tag.
 - [ ] A edit button (question that the logged in user created). When clicking on the button, users will be taken to a page with a form to edit the question.
 - [ ] A delete button (question that the logged in user created). When clicking on the button, users will be taken to the home page.
 - [ ] A button to create new answer for that question (for logged in users). When clicking on the button, users will be taken to the page to create a new answer for that question.
