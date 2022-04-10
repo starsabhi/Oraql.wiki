@@ -29,7 +29,7 @@ Oraql is a Quora clone for users to ask and answer questions about supernatural 
 * search by tag
 
 6. Oraql topics/tags
-* logged in users can add at least one tag/topic to questions they've posted
+* logged in users can add one tag/topic to questions they've posted
 * All users can click on tags to view a list of recent questions that contain that tag
 
 7. A production README file for your GitHub repository containing
