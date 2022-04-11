@@ -4,7 +4,7 @@
 |   id       | integer   | not null, primary key|
 | username | string(20) | unique, not null|
 |email|string|not null, unique, indexed|
-|password|string(30)|not null|
+|password|string|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 * Index on email, unique: true
