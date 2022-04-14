@@ -1,7 +1,7 @@
 Welcome to the Oraql wiki!
 
 Description:
-Oraql is a Quora clone for users to ask and answer questions about supernatural phenomena. Users can also comment on answers.
+Oraql is a Quora clone for users to ask and answer questions about supernatural phenomena.
 
 1. New account creation, login, and guest/demo login
 * sign-up, login, log out
