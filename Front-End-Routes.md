@@ -8,11 +8,12 @@ A navbar is displayed across all pages of the app, and contains links to:
 
  `GET /users/login`
 
- `GET /users/logout`
-
- `GET /search`
+ `POST /users/logout`
 
  `GET /questions/new`
+
+ `POST /search/results`
+
 
 # /users/login
 This page displays a log in form
@@ -39,21 +40,16 @@ This page displays a sign up form
 
     `GET /users/login`
 
-# /questions
+# /
 This page displays all questions
 
 * Route to page:
 
-    `GET /questions`
+    `GET /`
 * Routes from page:
-
-    `GET /questions/new`
 
     `GET /questions/:id`
 
-    `POST /questions/:id/delete`
-
-    `GET /questions/:id/edit`
 
 # /questions/new
 This page displays a form for creating a new question
@@ -65,7 +61,7 @@ This page displays a form for creating a new question
 
     `POST /questions`
 
-    `GET /questions` (cancel creating a new question and redirect to Questions page)
+    `GET /` (cancel creating a new question and redirect to the home page displaying all questions)
 
 # /questions/:id
 This page displays a specific question and all answers to the question
@@ -89,13 +85,13 @@ This page displays a form to create a new answer to a question
 
     `POST /questions/:id/answers`
 
-    `GET /questions/:id/`  (cancel creating a new answer)
+    `GET /questions/:id/`  (cancel creating a new answer and redirect to the question page)
 
 # /search/results
 This page displays results of a search
 * Route to page:
 
-    `GET /search/results`
+    `POST /search/results`
 * Routes from page:
 
     `GET /questions/:id`  (a list of questions)
