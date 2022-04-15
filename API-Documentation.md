@@ -10,8 +10,3 @@ This web app uses the following API routes to dynamically update the page to cre
 * A logged-in user can delete one of their own Answers, removing it from the list of visible Answers without causing a refresh/redirect.
 
    `DELETE /questions/:id/answers/:id`
-
-## BONUS: Comments
-* A logged-in user can delete one of their own Comments, removing it from the list of visible Comments without causing a refresh/redirect.
-
-   `DELETE /api/comments/:id`
