@@ -24,4 +24,5 @@ Oraql is a Quora clone for users to ask and answer questions about supernatural 
 
 ## 5. Oraql tags
 * logged in users can add one tag to questions they've posted
+* any user can view questions by tags when clicking on a tag
 
