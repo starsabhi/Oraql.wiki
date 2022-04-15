@@ -95,3 +95,11 @@ This page displays results of a search
 * Routes from page:
 
     `GET /questions/:id`  (a list of questions)
+# /tags/:id
+This page displays a list of questions with a specific tag
+* Route to page:
+
+    `GET /tags/:id`
+* Routes from page:
+
+    `GET /questions/:id`  (a list of questions)
